@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: local.mcp.mysql.MysqlMcpServerTest
--------------------------------------------------------------------------------
-Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.587 s -- in local.mcp.mysql.MysqlMcpServerTest
